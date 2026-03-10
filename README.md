@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Reynier 👋
 
-<!--
-**reynier100/reynier100** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Cloud / DevOps Engineer based in Florida.
 
-Here are some ideas to get you started:
+I am currently learning cloud infrastructure, Linux administration, and automation with the goal of becoming a Cloud or DevOps engineer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Technologies I'm Learning
+- AWS (EC2, Cloud Fundamentals)
+- Linux
+- Git & GitHub
+- Nginx
+- Terraform (learning)
+- CI/CD (learning)
+
+## 📂 Projects
+
+### AWS EC2 Nginx Web Server
+Deployed a Linux EC2 instance on AWS and configured an Nginx web server to host a static website.
+
+Technologies used:
+- AWS EC2
+- Amazon Linux
+- Nginx
+- Linux CLI
+- GitHub
+
+Project Repository:  
+https://github.com/reynier100/aws-ec2-nginx-webserver
+
+## 🎯 Current Goal
+Build real cloud infrastructure projects and transition into a Junior Cloud / DevOps engineering role.
